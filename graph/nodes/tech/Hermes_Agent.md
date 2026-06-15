@@ -1,22 +1,24 @@
-# 🤖 Hermes Agent
+# Hermes Agent
 
-- **Модель:** openrouter/owl-alpha
-- **Контекст:** 1M, free tier
-- **Провайдер:** OpenRouter
+- **Model:** openrouter/owl-alpha
+- **Kontekst:** 1M, free tier
+- **Provayder:** OpenRouter
 - **Gateway:** localhost
-- **Профили:** 6 штук (см. [[Агенты]])
+- **Profili:** 6 shtuk (sm. [[Agenty]])
 
-## Профили
-- **default** — оркестратор
-- **coder** — разработка
-- **researcher** — поиск инфы
-- **critic** — ревью
-- **devops** — инфраструктура
-- **secretary** — документы
+## Profili
+- **default** — orkestrator
+- **coder** — razrabotka
+- **researcher** — poisk infi
+- **critic** — revyu
+- **devops** — infrastruktura
+- **secretary** — dokumenty
 
-## Маршрутизация
-`hermes chat --profile <name> -q "<task>" --quiet`
+## Marshrutizaciya
+```
+hermes chat --profile <name> -q "<task>" --quiet
+```
 
-## Важно
-- При gateway shutdown `cache/documents` обнуляется
-- Сжатие контекста на 50% пороге
+## Vazhno
+- Pri gateway shutdown cache/documents obnulyaetsya
+- Szhatie konteksta na 50% poroge

@@ -1,17 +1,22 @@
-# 📓 Obsidian Vault
+# Obsidian Vault
 
-- **Путь:** `/root/ObsidianVault`
-- **Git repo:** `nikitahargvis-prog/obsidian-vault`
-- **SSH key:** `/root/.ssh/id_ed25519_obsidian`
-- **Синхронизация:** Git+SSH (предпочтительно), WebDAV как fallback
+- **Put:** /root/ObsidianVault
+- **Git repo:** nikitahargvis-prog/obsidian-vault
+- **SSH key:** /root/.ssh/id_ed25519_obsidian
+- **Sinhronizaciya:** Git+SSH (predpochtitelno), WebDAV kak fallback
 - **iOS:** Working Copy Pro + Obsidian
 
-## Структура
-- `notes/` — заметки
-- `daily/` — ежедневные логи
-- `projects/` — проекты
-- `tasks/` — задачи
-- `graph/` — граф памяти (nodes, edges, views)
+## Struktura
+- notes/ — zametki
+- daily/ — ezhednevnye logi
+- projects/ — proekty
+- tasks/ — zadachi
+- graph/ — graf pamyati (nodes, edges, views)
 
-## Важно
-- Fine-grained PATs не работают (403) — использовать Classic token или SSH
+## Git komandy
+```
+cd /root/ObsidianVault && git add -A && git commit -m "..." && git push
+```
+
+## Vazhno
+- Fine-grained PATs ne rabotayut (403) — ispolzovat Classic token ili SSH
